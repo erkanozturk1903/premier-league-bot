@@ -1,0 +1,28 @@
+# Core dependencies for the Premier League News Bot
+openai>=1.0.0                # OpenAI GPT-4 API client
+beautifulsoup4>=4.12.0       # HTML parsing for web scraping
+requests>=2.31.0             # HTTP requests for web scraping
+python-dotenv>=1.0.0         # Environment variable management
+
+# PDF generation
+reportlab>=4.0.0             # Professional PDF report generation
+pillow>=10.0.0              # Image processing for PDFs
+
+# Email and communication
+# Built-in smtplib is used, no additional dependencies needed
+
+# Data validation and typing
+typing-extensions>=4.0.0     # Enhanced type hints support
+
+# Scheduling (optional)
+schedule>=1.2.0              # Automated task scheduling
+
+# Development dependencies (optional)
+ipython>=8.0.0              # Interactive Python shell
+pytest>=7.0.0               # Testing framework
+mypy>=1.0.0                 # Static type checking
+black>=22.0.0               # Code formatting
+flake8>=5.0.0               # Code linting
+
+# Logging enhancements (optional)
+colorlog>=6.0.0             # Colored console logging
